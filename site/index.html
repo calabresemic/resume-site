@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
@@ -89,20 +89,6 @@
       <div class="cert-grid">
 
         <article class="cert-card">
-          <div class="cert-card__badge cert-card__badge--embed" data-iframe-width="150" data-iframe-height="150" data-share-badge-id="d02bb65e-e306-434f-9940-0c42fc4b1853" data-share-badge-host="https://www.credly.com"></div>
-          <h3 class="cert-card__name">AWS Certified: Cloud Practitioner — Foundational</h3>
-          <p class="cert-card__issuer">Amazon Web Services</p>
-          <p class="cert-card__meta"><span>Issued Dec 2022</span><span>·</span><span>Expires Jan 2027</span></p>
-        </article>
-
-        <article class="cert-card">
-          <div class="cert-card__badge cert-card__badge--embed" data-iframe-width="150" data-iframe-height="150" data-share-badge-id="9c878097-f356-4c9e-ae6c-f250477fac3c" data-share-badge-host="https://www.credly.com"></div>
-          <h3 class="cert-card__name">AWS Certified: Solutions Architect — Associate</h3>
-          <p class="cert-card__issuer">Amazon Web Services</p>
-          <p class="cert-card__meta"><span>Issued Jan 2024</span><span>·</span><span>Expires Jan 2027</span></p>
-        </article>
-
-        <article class="cert-card">
           <a class="cert-card__badge cert-card__badge--framed" href="https://learn.microsoft.com/api/credentials/share/en-us/MichaelCalabrese-5919/1440D73EBCE204F0?sharingId=97C90DDCF6DAC8F2" target="_blank" rel="noopener" aria-label="View Microsoft Certified Fundamentals credential">
             <span class="cert-card__badge-frame">
               <img src="images/microsoft-certified-fundamentals-badge.svg" width="105" height="105" alt="Microsoft Certified Fundamentals badge" loading="lazy">
@@ -145,7 +131,7 @@
           <div class="cert-card__badge cert-card__badge--embed" data-iframe-width="150" data-iframe-height="150" data-share-badge-id="48942296-0dce-4a54-8877-dd569851726a" data-share-badge-host="https://www.credly.com"></div>
           <h3 class="cert-card__name">Linux Essentials</h3>
           <p class="cert-card__issuer">Linux Professional Institute</p>
-          <p class="cert-card__meta"><span>Issued Nov 2023</span><span>·</span><span>No expiration</span></p>
+          <p class="cert-card__meta"><span>Issued Jan 2023</span><span>·</span><span>No expiration</span></p>
         </article>
 
       </div>
@@ -168,15 +154,21 @@
             <li>Utilize Splunk and network management applications to build and operate robust monitoring and control solutions for multiple networks and device types.</li>
             <li>Work extensively on leveraging python to extend functionality of an in-house network management and control application to allow polling of new devices and to create a REST API interface.</li>
           </ul>
+          <h4 class="timeline__sub">Special projects</h4>
+          <ul class="timeline__points timeline__points--projects">
+            <li><strong>LDAP replacement:</strong> Engineered an LDAP replacement for an existing solution that was beyond support and hard to manage or troubleshoot. Reworked Role Based Access policies to create clear delineation of responsibilities and reduce excessive permissions. Implemented group-based authentication for most applications and integrated a custom network management app that required significant schema modifications.</li>
+            <li><strong>IPAM upgrade:</strong> Designed and engineered an upgrade to the IP Address Management and DNS solution to reduce management overhead and complexity. Utilized IPControl software to combine the management of devices, IPs, DNS records, and DNS server configurations in the same interface. Integrated with LDAP solution to provide location-based records similar to Active Directory Sites.</li>
+          </ul>
         </li>
         <li class="timeline__item">
           <p class="timeline__date">06/2022 — 01/2023</p>
           <h3 class="timeline__role">DCGS-A Senior Field Service Representative · General Dynamics IT</h3>
           <ul class="timeline__points">
-            <li>Section supervisor to 30 technicians. Managed workflow and communication between work center and outside agencies.</li>
-            <li>Oversaw operations and maintenance of over 730 Domain Controllers in support of USAF and USSF</li>
-            <li>Managed, supervised, and performed planning and implementation of projects across multiple networks</li>
-            <li>Created multiple PowerShell tools to increase efficiency of daily tasks.</li>
+            <li>Assisted with software installation, configuration, patching, and maintenance of both RHEL and Windows systems.</li>
+            <li>Configured NetApp Storage and Cisco switches along with VMware ESXi hosts.</li>
+            <li>Responsible for backup and disaster recovery of Linux and Windows systems.</li>
+            <li>Regularly performed software, hardware, and network troubleshooting and problem identification and resolution.</li>
+            <li>Helped to coordinate between different offices to facilitate troubleshooting efforts.</li>
           </ul>
         </li>
         <li class="timeline__item">
@@ -184,9 +176,15 @@
           <h3 class="timeline__role">Directory Services Supervisor · United States Air Force</h3>
           <ul class="timeline__points">
             <li>Section supervisor to 30 technicians. Managed workflow and communication between work center and outside agencies.</li>
-            <li>Oversaw operations and maintenance of over 730 Domain Controllers in support of USAF and USSF</li>
-            <li>Managed, supervised, and performed planning and implementation of projects across multiple networks</li>
+            <li>Oversaw operations and maintenance of over 730 Domain Controllers in support of USAF and USSF.</li>
+            <li>Managed, supervised, and performed planning and implementation of projects across multiple networks.</li>
             <li>Created multiple PowerShell tools to increase efficiency of daily tasks.</li>
+          </ul>
+          <h4 class="timeline__sub">Special projects</h4>
+          <ul class="timeline__points timeline__points--projects">
+            <li><strong><a href="https://github.com/calabresemic/Admin-Scripts" target="_blank" rel="noopener">Admin Scripts</a>:</strong> Authored a GUI application based on Windows Forms that leveraged the Windows RSAT tools to allow enterprise and base level admins to create and manage users, groups, computers, and service accounts.</li>
+            <li><strong><a href="https://github.com/calabresemic/SCAPer" target="_blank" rel="noopener">SCAP/STIG Project</a>:</strong> Automated security compliance checks on over 1,200 assets by authoring multiple PowerShell scripts consisting of over 17,000 lines, built up from a very small original framework. The script performed around 80-90% of checks for systems and automatically populated checklist files, which saved hundreds of man hours every quarter.</li>
+            <li><strong><a href="https://github.com/calabresemic/WorkScripts/tree/main/Langley/NonCompliance" target="_blank" rel="noopener">Account Compliance Project</a>:</strong> Engineered automated compliance enforcement mechanism for 22 domains across the world. Disabled and/or deleted user and computer accounts that didn’t meet specific requirements. This tool is still used today in the Air Force.</li>
           </ul>
         </li>
         <li class="timeline__item">
@@ -198,7 +196,7 @@
             <li>Standardized user privileges and system settings using automated deployment tools such as Group Policy Management Console (GPMC) and Group Policy Administrator (GPA).</li>
             <li>Processed, documented, and coordinated resolution of trouble calls from lower echelons.</li>
             <li>Planned and implemented configuration changes based on customer requests.</li>
-            <li>Evaluated and implemented DISA SCAP and STIG requirements across assets in multiple domains</li>
+            <li>Evaluated and implemented DISA SCAP and STIG requirements across assets in multiple domains.</li>
           </ul>
         </li>
         <li class="timeline__item">
@@ -256,7 +254,7 @@
   </main>
 </div>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=2"></script>
 <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 </body>
 </html>

@@ -360,6 +360,16 @@ main {
   flex-direction: column;
   gap: 8px;
 }
+.timeline__sub {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 6px 0 0;
+}
+.timeline__points--projects { grid-row: 4; }
 .timeline__points li {
   position: relative;
   padding-left: 18px;
@@ -527,4 +537,10 @@ main {
   .cert-grid { grid-template-columns: 1fr; }
   .project-grid { grid-template-columns: 1fr; }
   .timeline__item { grid-template-columns: 1fr; gap: 8px; }
+  /* Undo the two-column placement so date, role and points stack full width */
+  .timeline__date,
+  .timeline__role,
+  .timeline__sub,
+  .timeline__points { grid-column: 1; grid-row: auto; }
+  .timeline__role { margin-bottom: 6px; }
 }
